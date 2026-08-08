@@ -1,0 +1,5 @@
+.obsidian/workspace*.json
+.trash/
+90_附件/大型文件/
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+interface:
+  display_name: "管理学习主题"
+  short_description: "创建、导入、检查并维护相互隔离的中文学习主题知识空间"
+  default_prompt: "使用 $manage-learning-topics 创建一个新的中文学习主题并接入知识库。"
